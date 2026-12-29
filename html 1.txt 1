@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mancherial Ceramic Pipes | Salt Glazed Stoneware (SWG) Pipes</title>
+  <meta name="description" content="Mancherial Ceramic Pipes - Quality Salt Glazed Stoneware (SWG) ceramic drainage pipes (100mm to 300mm) & fittings in Mancherial, Telangana.">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background: #f8fafc; color: #1e293b; line-height: 1.6; }
+    header { background: #0f172a; color: #fff; padding: 16px 20px; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.15); }
+    .nav-wrap { max-width: 1100px; margin: auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    .brand h1 { font-size: 1.4rem; letter-spacing: 0.4px; }
+    .brand p { font-size: 0.82rem; color: #cbd5e1; }
+    .nav-btns a { text-decoration: none; padding: 8px 14px; border-radius: 6px; font-weight: 600; font-size: 0.9rem; margin-left: 6px; display: inline-block; }
+    .btn-call { background: #2563eb; color: #fff; }
+    .btn-wa { background: #16a34a; color: #fff; }
+    .hero { background: linear-gradient(135deg, #0f172a, #334155); color: #fff; text-align: center; padding: 65px 20px; }
+    .hero h2 { font-size: 2.1rem; margin-bottom: 12px; }
+    .hero p { max-width: 720px; margin: 0 auto 24px; color: #e2e8f0; font-size: 1.05rem; }
+    .hero-btns a { display: inline-block; padding: 12px 24px; margin: 6px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 1rem; }
+    section { max-width: 1100px; margin: 42px auto; padding: 0 20px; }
+    .section-title { text-align: center; font-size: 1.65rem; color: #0f172a; margin-bottom: 24px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+    .card { background: #fff; padding: 22px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); text-align: center; border-top: 4px solid #0f172a; }
+    .card h3 { font-size: 1.25rem; color: #0f172a; margin-bottom: 8px; }
+    .card p { font-size: 0.92rem; color: #475569; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .feat-box { background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+    .feat-box h4 { color: #0f172a; margin-bottom: 6px; }
+    .contact-box { background: #fff; padding: 30px; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.07); text-align: center; }
+    .contact-box p { margin: 8px 0; font-size: 1rem; }
+    footer { background: #0f172a; color: #cbd5e1; text-align: center; padding: 18px; font-size: 0.88rem; margin-top: 40px; }
+    .sticky-mobile { position: fixed; bottom: 0; left: 0; right: 0; display: flex; z-index: 200; }
+    .sticky-mobile a { flex: 1; text-align: center; padding: 14px; color: #fff; font-weight: 700; text-decoration: none; font-size: 1rem; }
+    @media (min-width: 768px) { .sticky-mobile { display: none; } }
+    @media (max-width: 767px) { body { padding-bottom: 52px; } .nav-btns { display: none; } .hero h2 { font-size: 1.6rem; } }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-wrap">
+      <div class="brand">
+        <h1>Mancherial Ceramic Pipes</h1>
+        <p>Salt Glazed Stoneware (SWG) Drainage Pipes & Fittings</p>
+      </div>
+      <div class="nav-btns">
+        <a class="btn-call" href="tel:+917981174911">Call Now</a>
+        <a class="btn-wa" href="
