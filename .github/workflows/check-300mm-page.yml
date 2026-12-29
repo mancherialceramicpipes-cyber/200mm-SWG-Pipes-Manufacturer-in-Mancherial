@@ -1,0 +1,22 @@
+name: Check 300mm SWG product page
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "300mm-swg-pipes-in-mancherial.html"
+      - "README.md"
+      - "scripts/check_300mm_page.py"
+      - ".github/workflows/check-300mm-page.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate HTML structure and links
+        run: python3 scripts/check_300mm_page.py
